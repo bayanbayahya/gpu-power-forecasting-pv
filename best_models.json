@@ -1,0 +1,10 @@
+{
+  "best_baseline": {
+    "test_a_unseen_jobs": "early_power_rule",
+    "test_b_unseen_families": "early_power_rule"
+  },
+  "best_ml": {
+    "test_a_unseen_jobs": "xgboost",
+    "test_b_unseen_families": "ridge"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "H1": {
+    "best_ml": "xgboost",
+    "best_baseline": "early_power_rule",
+    "MAPE_reduction_pct": -2.0707638964829744,
+    "needed_pct": 20,
+    "ci_low": -0.3482738637489968,
+    "ci_high": -0.11709543147468927,
+    "part1_met": false,
+    "part2_met": true,
+    "verdict": "partly supported"
+  },
+  "H2": {
+    "model_test_a": "xgboost",
+    "family_gain_test_a_pct": 5.173762656019942,
+    "model_test_b": "ridge",
+    "family_gain_test_b_pct": -27.50043022976014,
+    "part1_met": false,
+    "part2_met": true,
+    "verdict": "not supported"
+  },
+  "H3": {
+    "model": "xgboost",
+    "within_5pct_of_sims": 100.0,
+    "part1_met": true,
+    "rho_bias": 0.990909090909091,
+    "rho_mae": -0.3545454545454546,
+    "part2_met": true,
+    "verdict": "supported"
+  }
+}

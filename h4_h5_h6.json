@@ -1,0 +1,31 @@
+{
+ "H4": {
+  "mape_rule": 77.96,
+  "drop_known_run_time_pct": 95.77,
+  "drop_known_power_pct": -2.0,
+  "verdict": "supported"
+ },
+ "H6": {
+  "best_ml": "xgboost",
+  "n_star_best_ml": 50,
+  "best_baseline": "early_power_rule",
+  "n_star_best_baseline": 200,
+  "verdict": "supported"
+ },
+ "H5": {
+  "model": "xgboost",
+  "MAPE_without": 79.58,
+  "MAPE_with": 75.94,
+  "gain_pct": 4.57,
+  "ci_low": -0.034,
+  "ci_high": 0.007,
+  "verdict": "not supported",
+  "secondary_best_with_vs_best_baseline_reduction_pct": 2.59,
+  "time_limit_values": {
+   "4294967295": 500,
+   "525600": 100
+  },
+  "n_users": 2,
+  "n_array_jobs": 1
+ }
+}

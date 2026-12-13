@@ -1,0 +1,24 @@
+{
+ "n_jobs": 3090,
+ "jobs_per_family": {
+  "unet": 1239,
+  "vgg": 560,
+  "inception": 484,
+  "resnet": 451,
+  "bert": 185,
+  "distilbert": 171
+ },
+ "best_ml": "xgboost",
+ "best_baseline": "early_power_rule",
+ "MAPE_best_ml": 80.66,
+ "MAPE_best_baseline": 99.26,
+ "MAPE_reduction_pct": 18.74,
+ "MAPE_family_avg_best_ml": 72.23,
+ "MAPE_family_avg_best_baseline": 79.39,
+ "ci_low": -0.373,
+ "ci_high": -0.273,
+ "verdict": "partly supported",
+ "pv_within_5pct_200_best_ml": 100.0,
+ "n_star_best_ml": 100,
+ "n_star_best_baseline": null
+}

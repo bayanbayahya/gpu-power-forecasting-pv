@@ -1,0 +1,12 @@
+model,n_star
+early_power_rule,200.0
+family_average,200.0
+global_median,
+mlp,50.0
+mlp_uncal,
+random_forest,100.0
+random_forest_uncal,
+ridge,50.0
+ridge_uncal,
+xgboost,50.0
+xgboost_uncal,
